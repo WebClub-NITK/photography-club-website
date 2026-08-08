@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NITK Photography Club backend
 
 This repository adds a CMS-first backend for the supplied event page. **Strapi** owns Events, Event Categories, Event Photos, Photo Categories, Comments, the Hero Section, media, publishing, and moderation. **Express** owns the home aggregation, related-event ranking, statistics, upload orchestration, and interaction counters. The browser talks only to Express at `http://localhost:5000/api`; Express talks to Strapi with a private API token.
@@ -79,3 +80,7 @@ Express enables Helmet and configured CORS, validates IDs and comment lengths, s
 ## Test checklist
 
 Use the example calls above to test event filters (including `PClub`/`External`), sorting/status filters, details, related events, blank gallery searches, invalid IDs, comments, upload rejection for GIF/oversize images, each counter, statistics, and `/api/home`. Approve an uploaded photo in Strapi, then confirm it appears in the gallery and its stats update.
+=======
+# pclub-website
+The website of Photography Club, NITK.
+>>>>>>> a26df90117dc4e8972e42d7c6435689e42af8bdf

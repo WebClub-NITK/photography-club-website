@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "nitk-pclub-backend",
   "private": true,
   "workspaces": ["server", "strapi"],
@@ -8,5 +9,50 @@
     "dev:strapi": "npm --workspace strapi run develop",
     "build:strapi": "npm --workspace strapi run build",
     "seed": "node scripts/seed.js"
+=======
+  "name": "photography-club-website",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@uiw/react-markdown-preview": "^5.1.3",
+    "add-to-calendar-button-react": "^2.8.1",
+    "clsx": "^2.1.1",
+    "corner-smoothing": "^0.1.5",
+    "file-saver": "^2.0.5",
+    "lucide-react": "^0.469.0",
+    "photography-club-website": "file:",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-icons": "^5.4.0",
+    "react-router": "^7.1.1",
+    "react-router-dom": "^7.1.3",
+    "react-typed": "^2.0.12",
+    "rehype-raw": "^7.0.0",
+    "rehype-sanitize": "^6.0.0",
+    "remark-gfm": "^4.0.1",
+    "tailwind-merge": "^2.6.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.17.0",
+    "eslint-plugin-react": "^7.37.2",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.16",
+    "globals": "^15.14.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.5"
+>>>>>>> a26df90117dc4e8972e42d7c6435689e42af8bdf
   }
 }
