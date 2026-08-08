@@ -1,0 +1,18 @@
+import express from "express";
+import cors from "cors";
+import helmet from "helmet";
+import { config } from "./config.js";
+import events from "./routes/events.js";
+import gallery from "./routes/gallery.js";
+import upload from "./routes/upload.js";
+import home from "./routes/home.js";
+import { errorHandler, notFound } from "./middleware/errors.js";
+const app = express();
+app.use(helmet({ crossOriginResourcePolicy: false }));
+app.use(cors({ origin: config.frontendUrl.split(",").map((x) => x.trim()), methods: ["GET", "POST", "PUT"], maxAge: 86400 }));
+app.use(express.json({ limit: "100kb" }));
+app.get("/health", (_req, res) => res.json({ success: true, data: { status: "ok" } }));
+app.get("/api", (_req, res) => res.json({ success: true, message: "PClub API is running", data: { health: "/health", home: "/api/home", events: "/api/events" } }));
+app.use("/api", home, events, gallery, upload);
+app.use(notFound); app.use(errorHandler);
+app.listen(config.port, () => console.log(`PClub API listening on http://localhost:${config.port}`));

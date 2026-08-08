@@ -1,0 +1,8 @@
+node_modules/
+.npm-cache/
+.env
+.cache/
+build/
+dist/
+strapi/.tmp/
+strapi/public/uploads/

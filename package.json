@@ -1,0 +1,12 @@
+{
+  "name": "nitk-pclub-backend",
+  "private": true,
+  "workspaces": ["server", "strapi"],
+  "scripts": {
+    "dev:server": "npm --workspace server run dev",
+    "start:server": "npm --workspace server start",
+    "dev:strapi": "npm --workspace strapi run develop",
+    "build:strapi": "npm --workspace strapi run build",
+    "seed": "node scripts/seed.js"
+  }
+}
