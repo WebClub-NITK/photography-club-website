@@ -1,4 +1,15 @@
 {
+<<<<<<< HEAD
+  "name": "nitk-pclub-backend",
+  "private": true,
+  "workspaces": ["server", "strapi"],
+  "scripts": {
+    "dev:server": "npm --workspace server run dev",
+    "start:server": "npm --workspace server start",
+    "dev:strapi": "npm --workspace strapi run develop",
+    "build:strapi": "npm --workspace strapi run build",
+    "seed": "node scripts/seed.js"
+=======
   "name": "photography-club-website",
   "private": true,
   "version": "0.0.0",
@@ -42,5 +53,6 @@
     "postcss": "^8.4.49",
     "tailwindcss": "^3.4.17",
     "vite": "^6.0.5"
+>>>>>>> a26df90117dc4e8972e42d7c6435689e42af8bdf
   }
 }

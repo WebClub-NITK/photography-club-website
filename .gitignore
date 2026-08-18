@@ -1,3 +1,13 @@
+<<<<<<< HEAD
+node_modules/
+.npm-cache/
+.env
+.cache/
+build/
+dist/
+strapi/.tmp/
+strapi/public/uploads/
+=======
 # Logs
 logs
 *.log
@@ -23,3 +33,4 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+>>>>>>> a26df90117dc4e8972e42d7c6435689e42af8bdf
